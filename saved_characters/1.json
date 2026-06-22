@@ -1,0 +1,56 @@
+{
+  "hero": "ROGUE",
+  "level": 1,
+  "exp": 16,
+  "consumables": {
+    "1": [],
+    "2": [
+      "MANA_LESSER"
+    ],
+    "3": [],
+    "4": [],
+    "5": []
+  },
+  "items": [
+    null,
+    null,
+    null,
+    [
+      "PRACTICE_SWORD~:PHYSICAL_DAMAGE:0.03~",
+      "Practice sword"
+    ],
+    null,
+    [
+      "WOODEN_SHIELD~:ARMOR:1:BLOCK_AMOUNT:3~:MOVEMENT_SPEED:0.15",
+      "Quick Wooden shield"
+    ],
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "money": 1,
+  "enabled_portals": {
+    "GOBLIN_HIDEOUT_REMOTE": "PORTAL_BLUE",
+    "DWARF_CAMP_REMOTE": "PORTAL_RED",
+    "GOBLIN_FORTRESS_REMOTE": "PORTAL_DARK",
+    "RED_BARON_FORTRESS_REMOTE": "PORTAL_GREEN",
+    "DEMON_HALL_REMOTE": "PORTAL_PURPLE"
+  },
+  "talents": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "total_time_played": 252069,
+  "active_quests": [
+    "RETRIEVE_FROG"
+  ],
+  "completed_quests": []
+}
